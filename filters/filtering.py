@@ -5,7 +5,7 @@ import numpy as np
 
 # 1. Average Filter
 def average_filter(image):
-    result = cv2.blur(image, (5, 5))
+    result = cv2.blur(image, (7, 7))
     return result
 
 
